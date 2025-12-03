@@ -25,7 +25,7 @@ classifiers = [
 ]
 keywords = ["computer-vision", "3d-vision", "spatial-ai", "perception", "deep-learning", "pytorch"]
 dependencies = [
-    "numpy",
+    "numpy==1.26.4",
     "torch",
     "torchvision",
     "torchaudio",

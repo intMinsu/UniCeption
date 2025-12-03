@@ -94,7 +94,7 @@ def create_requirements_files(temp_dir: Path, extras: list = None):
 
     # Base requirements (including PyTorch)
     base_reqs = [
-        "numpy",
+        "numpy==1.26.4",
         "torch",
         "torchvision",
         "torchaudio",
@@ -138,7 +138,7 @@ def create_offline_installation_files(output_dir: Path):
 
     # Base requirements (including PyTorch)
     base_reqs = [
-        "numpy",
+        "numpy==1.26.4",
         "torch",
         "torchvision",
         "torchaudio",
